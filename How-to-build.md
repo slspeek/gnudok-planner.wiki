@@ -33,6 +33,7 @@ bin/buildout
 
 ## Prepare postgres
 `sh prepare-pg.sh`
+
 Give two times 'planner'
 
 ## Run the tests
@@ -56,7 +57,7 @@ bin/django syncdb
 bin/django migrate
 ```
 
-### Run it ===
+### Run it
 ```
 bin/django runserver 
 ```
